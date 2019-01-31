@@ -16,4 +16,4 @@ observation from literature survey|requirements
 -|-|
 1.the machine will be used by all age group of people|the machine must be user friendly|
 2.the machine should be interactive|the machine should have haptic feedback and controls|
-3.the machine should be fixed|the machine should be fixed, so size may be big
+3.the machine should be fixed|the machine should be fixed, so size of the machine may be big
