@@ -9,11 +9,11 @@ Sl.no|Questions|Category|
 6|What is the age category of the people do you prefer it for?|  objective  |     
 7|Do you want a single player game?| Function |         
 8|What is the maximum time that you want the game machine to be active?|   CONSTRAINT|         
-9|Do you want it to be handled easily or do u want interact more?|objective  |         
+9|Do you want it to be handled easily or do you want interact more?|objective  |         
 
 
 observation from literature survey|requirements
 -|-|
 1.the machine will be used by all age group of people|the machine must be user friendly|
-2. the machine should be interactive|the machine should have haptic feedback and controls|
-3.
+2.the machine should be interactive|the machine should have haptic feedback and controls|
+3.the machine should be fixed|the machine should be fixed, so size may be big
