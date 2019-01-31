@@ -17,7 +17,7 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
 4| 0.96" OLED Display| Light emitting electrochemical cell(LEC)|     -
 
 1. ARDUINO
-   
+Reference: https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiyoKTuw5jgAhUHeH0KHbY_CakQjRx6BAgBEAU&url=https%3A%2F%2Fshopee.co.id%2FPromo-USB-to-TTL-Serial-RS232-PL2303-USB-Serial-Adapter-Converter-Murah-i.22843072.824916904&psig=AOvVaw3n0L44mJq83StezmryyaEI&ust=1549041616435344   
   ![arduino-nano-1](https://user-images.githubusercontent.com/46945391/52053390-37dfd100-257f-11e9-9d77-bef8e0e23080.jpg)
  
 2. NEMA 17
@@ -31,8 +31,10 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
 4. Oled 0.96" 
 
   ![oled](https://user-images.githubusercontent.com/46945391/52054163-9908a400-2581-11e9-8ec8-78c078f506de.jpg)
+# References for Component images:
 
-#Related Images for Existing Game Machine
+
+# Related Images for Existing Game Machine
   
    basketball
 
