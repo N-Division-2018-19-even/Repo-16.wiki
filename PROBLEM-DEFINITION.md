@@ -10,3 +10,9 @@ Sl.no|Questions|Category|
 7|Do you want a single player game?| Function |         
 8|What is the maximum time that you want the game machine to be active?|   cons    |         
 9|Do you want it to be handled easily or do u want interact more?|objective  |         
+
+
+observation from literature survey|requirements
+-|-|
+1.based on the type of experience of the client|the client want the machine to be interactive physically with easy handeling|
+2. 
