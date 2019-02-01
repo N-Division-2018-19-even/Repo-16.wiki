@@ -21,13 +21,16 @@ observation from literature survey|requirements
 3.The machine should handled:|Easily by the user so that interaction with stress relief is achieved| 
 4.The machine needs to be fixed or portable:|The machine must be a fixed one|
 
-## List of Design Objectives:
+## List of Design Objectives:# 1.1
 
 a. Machine must be made safe and affordable.
 
 b. Machine must be user friendly.
 
 c. Machine must be a stress buster with easy controls.
+
+### Problem Definition:
+"Design a game machine which is user friendly,safe and affordable."
 
 ##  Prioritising The Identified Objectives:
 
@@ -37,21 +40,23 @@ Safety|***|1|1|2|
 Affordable|0|***|1|1|
 User friendly|0|0|***|0|
 
-## Identifying The Constraints:
+## Identifying The Constraints:# 1.2
 
-a. The height of the machine should not exceed 1 metre.
+a. The height of the machine should not exceed 1 meter.
 
 b. Cost of the machine should not exceed Rs.4000/-
 
 c. The maximum time for the machine to be active should not exceed 5 hours.
+### Revised Problem Definition:
+"Design a game machine not exceeding 1 meter and within a budget of Rs.4000/- which is user friendly,safe and affordable"
 
-## Establish Functions:
+## Establish Functions:# 1.3
 
 a. The machine should consist of only a single game.
 
 b. The game should be a single player mode.
 
-## Problem Definition:
+## Revised Problem Definition:
 
 "Design an attractive game machine not exceeding the height of 1 meter with an affordable budget of Rs.4000/- that can be active at its maximum for 5 hours with only a single game with a single player mode for an average aged person which should be safe,user friendly and a stress buster."
 
