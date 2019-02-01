@@ -27,7 +27,7 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
 
   ![arduino-nano-1](https://user-images.githubusercontent.com/46945391/52053390-37dfd100-257f-11e9-9d77-bef8e0e23080.jpg)
    
-   author:amazon.com
+   credut:amazon.com
    
 2. **NEMA 17 stepper**
  
