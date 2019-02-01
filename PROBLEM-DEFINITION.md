@@ -58,6 +58,6 @@ b. The game should be a single player mode.
 
 ## Revised Problem Definition:
 
-"Design an attractive game machine not exceeding the height of 1 meter with an affordable budget of Rs.4000/- that can be active at its maximum for 5 hours with only a single game with a single player mode for an average aged person which should be safe,user friendly and a stress buster."
+"Design an  innovative interactive robotic game machine not exceeding the height of 1 meter with an affordable budget of Rs.4000/- that can be active at its maximum for 5 hours with only a single game with a single player mode for an average aged person which should be safe,user friendly and a stress buster."
 
 
