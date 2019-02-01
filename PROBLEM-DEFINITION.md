@@ -22,7 +22,7 @@ Sl.no|Questions such as|Answers|This question helps the designer to|
 4|What does active mean?|Active means it needs to be continuously interactive|OBJECTIVE|
 5|What type of experience do you want when you interact with game machine?|User friendly  with simple modes|  OBJECTIVE |      
 6|What can the maximum weight of the machine be?|Should not exceed 1 kilogram|CONSTRAINT|
-7|What is the minimum size of the machine required?|Should not exceed 1 meter| CONSTRAINT| 
+7|What is the minimum height of the machine required?|Should not exceed 1 meter| CONSTRAINT| 
 8|What is the maximum budget availed?|Should not exceed Rs.4000/-|  CONSTRAINT|      
 9|What is the maximum time that you want the game machine to be active?|Should not exceed 5 hours of interaction|   CONSTRAINT|
 10|What kind of shape do u prefer ?|Cube or spherical|CONSTRAINT|
