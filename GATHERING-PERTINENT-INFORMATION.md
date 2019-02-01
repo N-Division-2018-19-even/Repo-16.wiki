@@ -34,7 +34,10 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
    credut:amazon.com
    
 2. **NEMA 17 stepper**
- 
+#Working of Permanent Magnet Stepper Motor. The operation of this motor works on the principle that unlike poles attract 
+ each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces 
+ magnetic flux and establishes the North and South poles.
+
   Reference:https://user-images.githubusercontent.com/46945391/52053911-bbe68880-2580-11e9-865a-c3a5b3456c83.jpg
    
    ![nema17](https://user-images.githubusercontent.com/46945391/52053911-bbe68880-2580-11e9-865a-c3a5b3456c83.jpg)
