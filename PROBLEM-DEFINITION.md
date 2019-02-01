@@ -24,7 +24,9 @@ observation from literature survey|requirements
 ## List of Design Objectives:
 
 a. Machine must be made safe and affordable.
+
 b. Machine must be user friendly.
+
 c. Machine must be a stress buster with easy controls.
 
 ##  Prioritizing The Identified Objectives:
@@ -38,12 +40,15 @@ User friendly|0|0|***|0|
 ## Identifying The Constraints:
 
 a. The height of the machine should not exceed 1m.
+
 b. Cost of the machine should not exceed Rs.4000/-
+
 c. The maximum time for the machine to be active should not exceed 5 hours.
 
 ## Establish Functions:
 
 a. The machine should consist of only a single game.
+
 b. The game should be a single player mode.
 
 ## Problem Definition:
