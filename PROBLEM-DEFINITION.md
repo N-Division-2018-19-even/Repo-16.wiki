@@ -1,8 +1,15 @@
-## Case Study:
-1. Need Statement:"Game Machine"
-2. Designers: Vishal.L.N, Maruti, Ilyas, Sai Preetham
-3. Clients: Manikhantha Sir
-4. Users: Specifically for average aged people and also for children. 
+## Need Statement:
+A new shopping mall which has opened in Hubli is interested to have an innovative interactive robotic game in their gaming center. Though claw machine was mentioned by the client as an example she is not very keen on that game machine.
+
+## Designers
+1. Vishal 
+2. Maruti 
+3. Ilyas 
+4. Sai Preetham
+
+
+## Client:
+Manikhantha Sir
         
 
 ## Questions made up for gathering information:
