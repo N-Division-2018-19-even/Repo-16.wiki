@@ -81,7 +81,7 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
    
  ![game 1](https://user-images.githubusercontent.com/46945391/52054982-1d5c2680-2584-11e9-9ed8-37f5abe8dbaf.jpg)
 
-   credit: 
+   credit: amazon.in
    
   4.**Mini arcade game**
 
@@ -89,6 +89,6 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
    
    ![game 2](https://user-images.githubusercontent.com/46945391/52055058-58f6f080-2584-11e9-825d-c65e9ec2b827.jpg)
     
-
+   credit: 2donext.com
    
    
