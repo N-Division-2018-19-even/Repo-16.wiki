@@ -18,27 +18,30 @@ observation from literature survey|requirements
 -|-|
 1.The machine will be used by all age group of people:|The machine must be made safe and affordable|
 2.The type of experience between user and machine:|The machine should be physically enjoyable and a stress buster|
-3.The machine should handled:|Easily by the user so that interaction with stress relief is achieved| 
+3.The machine should be handled:|Easily by the user so that interaction with stress relief is achieved| 
 4.The machine needs to be fixed or portable:|The machine must be a fixed one|
 
 ## List of Design Objectives:# 1.1
 
-a. Machine must be made safe and affordable.
+a. Machine must be made made safe and affordable.
 
 b. Machine must be user friendly.
 
 c. Machine must be a stress buster with easy controls.
 
+d. Machine must be fixed at a place.
+
 ### Problem Definition:
-"Design a game machine which is user friendly,safe and affordable."
+"Design a game machine which is user friendly,safe and affordable at a fixed place as a stress buster."
 
-##  Prioritising The Identified Objectives:
+##  Prioritizing The Identified Objectives:
 
-GOALS|Safety|Affordable|User friendly|Score|
--|-|-|-|-|
-Safety|***|1|1|2|
-Affordable|0|***|1|1|
-User friendly|0|0|***|0|
+GOALS|Safety|Affordable|User friendly|Fixed at a place|Score|
+-|-|-|-|-|-|
+Safety|***|1|1|1|3|
+Affordable|0|***|1|1|2|
+User friendly|0|0|***|1|1|
+Fixed at a place|0|0|0|***|0|
 
 ## Identifying The Constraints:# 1.2
 
@@ -47,6 +50,7 @@ a. The height of the machine should not exceed 1 meter.
 b. Cost of the machine should not exceed Rs.4000/-
 
 c. The maximum time for the machine to be active should not exceed 5 hours.
+
 ### Revised Problem Definition:
 "Design a game machine not exceeding 1 meter and within a budget of Rs.4000/- which is user friendly,safe and affordable"
 
@@ -58,6 +62,6 @@ b. The game should be a single player mode.
 
 ## Revised Problem Definition:
 
-"Design an  innovative interactive robotic game machine not exceeding the height of 1 meter with an affordable budget of Rs.4000/- that can be active at its maximum for 5 hours with only a single game with a single player mode for an average aged person which should be safe,user friendly and a stress buster."
+"Design an  innovative interactive robotic game machine not exceeding the height of 1 meter with an affordable budget of Rs.4000/- that can be active at its maximum for 5 hours with only a single game with a single player mode for an average aged person which should be safe,user friendly at a fixed place as a stress buster."
 
 
