@@ -8,7 +8,7 @@ Sl.no|Questions such as|This question helps the designer to|
 4|What type of experience do you want when you interact with game machine?|  OBJECTIVE |      
 5|Should the machine be fixed or portable?|  OBJECTIVE |     
 6|What is the age category of the people do you prefer it for?|  OBJECTIVE   |     
-7|Do you want a single player game?| Function |         
+7|Do you want a single player game?| FUNCTION|         
 8|What is the maximum time that you want the game machine to be active?|   CONSTRAINT|         
 9|Do you want it to be handled easily or do you want interaction more?|OBJECTIVE |  
        
@@ -29,7 +29,7 @@ b. Machine must be user friendly.
 
 c. Machine must be a stress buster with easy controls.
 
-##  Prioritizing The Identified Objectives:
+##  Prioritising The Identified Objectives:
 
 GOALS|Safety|Affordable|User friendly|Score|
 -|-|-|-|-|
@@ -39,7 +39,7 @@ User friendly|0|0|***|0|
 
 ## Identifying The Constraints:
 
-a. The height of the machine should not exceed 1m.
+a. The height of the machine should not exceed 1 metre.
 
 b. Cost of the machine should not exceed Rs.4000/-
 
