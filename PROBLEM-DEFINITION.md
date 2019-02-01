@@ -15,21 +15,21 @@ Manikhantha Sir
 ## Questions made up for gathering information:
 
 Sl.no|Questions such as|Answers|This question helps the designer to|
--|-|-|
+-|-|-|-|
 1|Do you want it to be handled easily or do you want interaction more?|I need it to be handled easily|OBJECTIVE |  
 2|What is the age category of the people do you prefer it for?|Averaged age group|  OBJECTIVE   | 
 3|Should the machine be fixed or portable?|It needs to be fixed|  OBJECTIVE |   
-4|What does active mean?|Active means it needs to be continuously interactive|OBJECTIVES|
+4|What does active mean?|Active means it needs to be continuously interactive|OBJECTIVE|
 5|What type of experience do you want when you interact with game machine?|User friendly  with simple modes|  OBJECTIVE |      
 6|What can the maximum weight of the machine be?|Should not exceed 1 kilogram|CONSTRAINT|
 7|What is the minimum size of the machine required?|Make it with respect to an average aged person| CONSTRAINT| 
 8|What is the maximum budget availed?|Should not exceed Rs.4000/-|  CONSTRAINT|      
 9|What is the maximum time that you want the game machine to be active?|Should not exceed 5 hours of interaction|   CONSTRAINT|
-10|What shape and material should it be made with?|Cube or spherical|CONSTRAINT|
+10|What kind of shape do u prefer ?|Cube or spherical|CONSTRAINT|
 11|How many games do you want in game machine?|Only one|  FUNCTION|        
 12|Do you want a single player game?|Yes| FUNCTION|
-13|What type of entertainment is expected form the user?|Stress buster and enjoyable|FUNCTIONS|
-14|How should the machine interact with users?|Physical|FUNCTIONS| 
+13|What type of entertainment is expected form the user?|Stress buster and enjoyable|FUNCTION|
+14|How should the machine interact with users?|Physical|FUNCTION| 
    
        
 ## Information obtained through basic research and customer interaction:
@@ -39,29 +39,30 @@ observation from literature survey|requirements
 1.The machine will be used by all age group of people:|The machine must be made safe and affordable|
 2.The type of experience between user and machine:|The machine should be enjoyable and a stress buster|
 3.The machine should be handled:|Easily by the user so that interaction with stress relief is achieved| 
-4.The machine needs to be fixed or portable:|The machine must be a fixed one|
+4.The machine needs to be fixed or portable:|The machine must not be a portable one|
 
 ## List of Design Objectives:# 1.1
 
-a. Machine must be made made safe and affordable.
+a. Safe and affordable.
 
-b. Machine must be user friendly.
+b. User friendly.
 
-c. Machine must be a stress buster with easy controls.
+c.Stress buster with easy controls.
 
-d. Machine must be fixed at a place.
+d. No portability
+
 
 ### Problem Definition:
 "Design a game machine which is user friendly,safe and affordable at a fixed place as a stress buster."
 
 ##  Prioritizing The Identified Objectives:
 
-GOALS|Safety|Affordable|User friendly|Fixed at a place|Score|
+GOALS|Safety|Affordable|User friendly|Portability|Score|
 -|-|-|-|-|-|
 Safety|***|1|1|1|3|
 Affordable|0|***|1|1|2|
 User friendly|0|0|***|1|1|
-Fixed at a place|0|0|0|***|0|
+Portability|0|0|0|***|0|
 
 ## Identifying The Constraints:# 1.2
 
@@ -76,9 +77,11 @@ c. The maximum time for the machine to be active should not exceed 5 hours.
 
 ## Establish Functions:# 1.3
 
-a. The machine should consist of only a single game.
+a. Consist of only a single game.
 
 b. The game should be a single player mode.
+
+c. The game should be a stress buster and enjoyable one.
 
 ## Revised Problem Definition:
 
