@@ -22,6 +22,10 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
 
 ## References and images of the components
 1.**ARDUINO nano**
+#An Arduino is actually a microcontroller based kit which can be either used directly by purchasing from the vendor or 
+ can be made at home using the components, owing to its open source hardware feature. It is basically used in 
+ communications and in controlling or operating many devices.
+
  
  Reference:https://user-images.githubusercontent.com/46945391/52053390-37dfd100-257f-11e9-9d77-bef8e0e23080.jpg
 
