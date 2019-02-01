@@ -1,3 +1,10 @@
+## Case Study:
+1. Need Statement:"Game Machine"
+2. Designers: Vishal.L.N, Maruti, Ilyas, Sai Preetham
+3. Clients: Manikhantha Sir
+4. Users: Specifically for average aged people and also for children. 
+        
+
 ## Questions made up for gathering information:
 
 Sl.no|Questions such as|This question helps the designer to|
