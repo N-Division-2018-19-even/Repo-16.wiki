@@ -34,6 +34,11 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
    credut:amazon.com
    
 2. **NEMA 17 stepper**
+#Working of Permanent Magnet Stepper Motor. The operation of this motor works on the principle that unlike poles attract 
+ each other and like poles repel each other. When the stator windings are excited with a DC supply, it produces 
+ magnetic flux and establishes the North and South poles.
+ 
+
  
   Reference:https://user-images.githubusercontent.com/46945391/52053911-bbe68880-2580-11e9-865a-c3a5b3456c83.jpg
    
@@ -43,6 +48,10 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
      
 
 3.**A4998 driver**
+#The A4988 is a microstepping driver for controlling bipolar stepper motors which has built-in translator for 
+ easy operation.This means that we can control the stepper motor with just 2 pins from our controller,or one for 
+ controlling the rotation direction and the other for controlling the steps.
+
 
   Reference:https://user-images.githubusercontent.com/46945391/52054049-3adbc100-2581-11e9-980f-b993767d81f1.jpg
   
@@ -51,6 +60,11 @@ Sl.No|Electrical Components|Working Principle|Mechanical Components|
     credit:robotistan.com      
      
 4.**Oled 0.96 display**
+#OLED work in a similar way to conventional diodes and LEDs,but instead of using layers of n-type and p-type 
+semiconductors,they use organic molecules to produce their electrons and holes.A simple OLED is made up of six 
+different layers.On the top and bottom there are layers of protective glass or plastic.
+
+
 
   Reference:https://user-images.githubusercontent.com/46945391/52054163-9908a400-2581-11e9-8ec8-78c078f506de.jpg
 
