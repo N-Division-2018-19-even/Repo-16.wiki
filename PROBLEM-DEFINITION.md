@@ -14,32 +14,27 @@ Manikhantha Sir
 
 ## Questions made up for gathering information:
 
-Sl.no|Questions such as|Answers|
+Sl.no|Questions such as|Answers|Category
 -|-|-|-|
-1|Do you want it to be handled easily or do you want interaction more?|User friendly| 
-2|What is the age category of the people do you prefer it for?|Averaged age group|
-3|Should the machine be fixed or portable?|It needs to be fixed|  
-4|Should the machine be rugged?|Yes, the machine should be rugged|
-5|What type of experience do you want when you interact with game machine?|Extraordinary game experience with simple modes|       
-6|What can the maximum weight of the machine be?|Should not exceed 1 kilogram|
-7|What is the minimum height of the machine required?|Should not exceed 1 meter| 
-8|What is the maximum budget availed?|Should not exceed Rs.4000/-|     
-9|What is the maximum time that you want the game machine to be active?|Should not exceed 5 hours of interaction|   
-10|What kind of shape do u prefer ?|Cube or spherical|
-11|How many games do you want in game machine?|Only one|         
-12|Do you want a single player game?|Yes|
-13|What type of entertainment is expected form the user?|Stress buster and enjoyable|
-14|How should the machine interact with users?|Physical| 
+1|Do you want it to be handled easily or do you want interaction more?|User friendly|OBJECTIVE
+2|Should it create an extraordinary way of ejecting the ball?|yes|OBJECTIVE
+3|Should the machine be affordable?|Yes, It needs to be|OBJECTIVE  
+4|Should the machine be rugged?|Yes, the machine should be rugged|OBJECTIVE       
+5|What can the maximum weight of the machine be?|Should not exceed 1000 grams|CONSTRAINTS
+6|What is the minimum height of the machine required?|Should not exceed 1000 centimeters|CONSTRAINTS 
+7|What is the maximum budget availed?|Should not exceed Rs.4000/-|CONSTRAINTS     
+8|How much should be the line of sight?|Should not exceed 30 centimeters|CONSTRAINTS   
+9|What kind of shape do you prefer ?|Cube or spherical|CONSTRAINTS
    
        
 ## Information obtained through basic research and customer interaction:
 
 observation from literature survey|requirements
 -|-|
-1.The machine will be used by all age group of people:|The machine must be made safe and affordable|
-2.The type of experience between user and machine:|The machine should be enjoyable and a stress buster|
-3.The machine should be handled:|Easily by the user so that interaction with stress relief is achieved| 
-4.The machine needs to be fixed or portable:|The machine must not be a portable one|
+1.Cost of the machine:|should not exceed Rs.4000/-|
+2.Size of the machine(height):|Should not exceed 1 meter|
+3.Should be easy to use:|User friendly| 
+4.The ball should pop into the hoop accurately:|Auto location of the target|
 
 ## List of Design Objectives:# 1.1
 
@@ -47,22 +42,22 @@ a. Safe and affordable.
 
 b. User friendly.
 
-c.Stress buster with easy controls.
+c. Should be rugged.
 
-d. No portability
+d. Creating an extraordinary ejection of the ball
 
 
 ### Problem Definition:
-"Design a game machine which is user friendly,safe and affordable at a fixed place as a stress buster."
+"Design a game machine which is user friendly,safe and affordable and rugged with an extraordinary way of ejecting the ball ."
 
 ##  Prioritizing The Identified Objectives:
 
-GOALS|Safety|Affordable|User friendly|Portability|Score|
+GOALS|Safety|Affordable|Rugged|Extraordinary ejection|Score|
 -|-|-|-|-|-|
-Safety|***|1|1|1|3|
-Affordable|0|***|1|1|2|
-User friendly|0|0|***|1|1|
-Portability|0|0|0|***|0|
+Safety|***|0|1|1|2|
+Affordable|1|***|1|0|2|
+Rugged|0|0|***|1|1|
+Extraordinary ejection|0|1|0|***|1|
 
 ## Identifying The Constraints:# 1.2
 
@@ -70,10 +65,12 @@ a. The height of the machine should not exceed 1 meter.
 
 b. Cost of the machine should not exceed Rs.4000/-
 
-c. The maximum time for the machine to be active should not exceed 5 hours.
+c. The line of sight between ball and hoop should not exceed 30 centimeters.
+
+d. The weight of machine should not exceed 1000 grams
 
 ### Revised Problem Definition:
-"Design a game machine not exceeding 1 meter and within a budget of Rs.4000/- which is user friendly,safe and affordable"
+"Design a game machine which is user friendly,safe and affordable and rugged where it does not exceed the height of a meter and weighing less than a kilogram having a line of sight within 30 centimeters with an extraordinary way of ejecting the ball ."
 
 ## Functions Required:# 1.3
 
@@ -87,6 +84,5 @@ d. Automatically providing the balls for every next turn.
 
 ## Revised Problem Definition:
 
-"Design an  innovative interactive robotic game machine not exceeding the height of 1 meter with an affordable budget of Rs.4000/- that can be active at its maximum for 5 hours with only a single game with a single player mode for an average aged person which should be safe,user friendly at a fixed place as a stress buster."
-
+"Design a game machine which is user friendly,safe and affordable and rugged where it does not exceed the height of a meter and weighing less than a kilogram having a line of sight within 30 centimeters with an extraordinary way of ejecting the ball that can automatically locate the ball, providing enough storage for the balls with the required amount of force to push the ball through the hoops with a budget of Rs.4000/-."
 
