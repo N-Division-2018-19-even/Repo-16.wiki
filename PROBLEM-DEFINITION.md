@@ -23,7 +23,9 @@ Sl.no|Questions such as|Answers|Category
 5|What can the maximum weight of the machine be?|Should not exceed 1000 grams|CONSTRAINTS
 6|What is the minimum height of the machine required?|Should not exceed 1000 centimeters|CONSTRAINTS 
 7|What is the maximum budget availed?|Should not exceed Rs.4000/-|CONSTRAINTS     
-8|How much should be the line of sight?|Should not exceed 30 centimeters|CONSTRAINTS   
+8|How much should be the line of sight?|Should not exceed 30 centimeters|CONSTRAINTS
+9|Any extra specifications needed by the clients?|No, this is sufficient|  -
+10|How should the movement of the launched ball be?|    
    
        
 ## Information obtained through basic research and customer interaction:
