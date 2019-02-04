@@ -34,9 +34,9 @@ observation from literature survey|requirements
 -|-|
 1.Cost of the machine:|should not exceed Rs.4000/-|
 2.Size of the machine(height):|Should not exceed 1 meter|
-3.Should be easy to use:|User friend
-ly| 
+3.Should be easy to use:|User friendly| 
 4.The ball should pop into the hoop accurately:|Auto location of the target|
+
 
 ## List of Design Objectives:# 1.1
 
