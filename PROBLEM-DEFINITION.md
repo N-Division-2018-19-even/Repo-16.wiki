@@ -9,7 +9,7 @@ A new shopping mall which has opened in Hubli is interested to have an innovativ
 
 
 ## Client:
-Manikhantha Sir
+Manikhantha 
         
 
 ## Questions made up for gathering information:
@@ -24,7 +24,6 @@ Sl.no|Questions such as|Answers|Category
 6|What is the minimum height of the machine required?|Should not exceed 1000 centimeters|CONSTRAINTS 
 7|What is the maximum budget availed?|Should not exceed Rs.4000/-|CONSTRAINTS     
 8|How much should be the line of sight?|Should not exceed 30 centimeters|CONSTRAINTS   
-9|What kind of shape do you prefer ?|Cube or spherical|CONSTRAINTS
    
        
 ## Information obtained through basic research and customer interaction:
@@ -52,10 +51,10 @@ d. Creating an extraordinary ejection of the ball
 
 ##  Prioritizing The Identified Objectives:
 
-GOALS|Safety|Affordable|Rugged|Extraordinary ejection|Score|
+GOALS|Safety and Affordable|User friendly|Rugged|Extraordinary ejection|Score|
 -|-|-|-|-|-|
-Safety|***|0|1|1|2|
-Affordable|1|***|1|0|2|
+Safety and Affordable|***|0|1|1|2|
+User friendly|1|***|1|0|2|
 Rugged|0|0|***|1|1|
 Extraordinary ejection|0|1|0|***|1|
 
@@ -84,5 +83,5 @@ d. Automatically providing the balls for every next turn.
 
 ## Revised Problem Definition:
 
-"Design a game machine which is user friendly,safe and affordable and rugged where it does not exceed the height of a meter and weighing less than a kilogram having a line of sight within 30 centimeters with an extraordinary way of ejecting the ball that can automatically locate the ball, providing enough storage for the balls with the required amount of force to push the ball through the hoops with a budget of Rs.4000/-."
+"Design a game machine which is user friendly,safe and affordable and rugged where it does not exceed the height of a meter and weighing less than a kilogram having a line of sight within 30 centimeters with an extraordinary way of ejecting the ball that can automatically locate the hoop, providing enough storage for the balls that are provided for every next turn with a budget of Rs.4000/-."
 
