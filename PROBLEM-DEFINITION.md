@@ -34,12 +34,13 @@ observation from literature survey|requirements
 -|-|
 1.Cost of the machine:|should not exceed Rs.4000/-|
 2.Size of the machine(height):|Should not exceed 1 meter|
-3.Should be easy to use:|User friendly| 
+3.Should be easy to use:|User friend
+ly| 
 4.The ball should pop into the hoop accurately:|Auto location of the target|
 
 ## List of Design Objectives:# 1.1
 
-a. Safe and affordable.
+a. Safe 
 
 b. User friendly.
 
@@ -53,9 +54,9 @@ d. Creating an extraordinary ejection of the ball
 
 ##  Prioritizing The Identified Objectives:
 
-GOALS|Safety and Affordable|User friendly|Rugged|Extraordinary ejection|Score|
+GOALS|Safety and|User friendly|Rugged|Extraordinary ejection|Score|
 -|-|-|-|-|-|
-Safety and Affordable|***|0|1|1|2|
+Safety |***|0|1|1|2|
 User friendly|1|***|1|0|2|
 Rugged|0|0|***|1|1|
 Extraordinary ejection|0|1|0|***|1|
@@ -77,7 +78,7 @@ d. The weight of machine should not exceed 1000 grams
 
 a. Auto locating the hoop.
 
-b. Amount of force required to push the ball in the hoop.
+b. Push the ball in the hoop.
 
 c. Providing storage space for extra balls
 
