@@ -1,20 +1,11 @@
-# Black Box Representation
+Black Box Representation
 
 
 
 
 
 
-# List of Main  Functions of a System
-
-
-
-
-
-
-
-
-# User Interaction-System Behaviour Table
+ List of Main  Functions of a System
 
 
 
@@ -23,8 +14,7 @@
 
 
 
-
-# Functional Tree
+User Interaction-System Behaviour Table
 
 
 
@@ -34,7 +24,17 @@
 
 
 
-# Glass Box Representation with Flow of Inputs
+Functional Tree
+
+
+
+
+
+
+
+
+
+Glass Box Representation with Flow of Inputs
 
    
   
@@ -44,14 +44,14 @@
 
 
 
-# Morphological Chart
+Morphological Chart
 
 
 
 
 
 
-# Minimum Four Concepts
+Minimum Four Concepts
 
 
 
