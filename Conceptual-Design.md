@@ -16,21 +16,14 @@
 
 
 User Interaction-System Behaviour Table
-MOVEMENT
-USER|	SYSTEM|
--|-|
-Switch the device on|The device starts|
-Start the ball launcher|The launcher starts TO and FRO motion|
-Press the trigger |The launcher launches the ball |
 
+### MOVEMENT
 
-
-
-
-
-
-
-
+Sl.no|USER|	SYSTEM|
+--|----|--------|
+1|Switch the device on|The device starts|
+2|Start the ball launcher|The launcher starts TO and FRO motion|
+3|Press the trigger |The launcher launches the ball |
 
 Functional Tree
 
