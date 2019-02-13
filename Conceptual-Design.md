@@ -16,9 +16,29 @@
 
 
 ## User Interaction-System Behaviour Table
+1.Digitalisation & Notification
 
+|                                  | Indicates when the game starts        |
+|----------------------------------|---------------------------------------|
+|                                  | Timer countdown                       |
 
+2. Launching
 
+| The ball is kept on the launcher |                                       |
+|----------------------------------|---------------------------------------|
+|                                  | The launcher launches the ball        |
+
+3. Sensing & Analysing
+
+|                                  | Senses the ball                       |
+|----------------------------------|---------------------------------------|
+|                                  | Analysing the ball through the basket |
+|                                  | Incrementing the score                |
+
+4.Storage
+
+|                                  | Balls are stored for the next launch. |
+|----------------------------------|---------------------------------------|
 
 ## Functional Tree
 
