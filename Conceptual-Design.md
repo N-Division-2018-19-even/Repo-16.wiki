@@ -2,7 +2,7 @@
 "Design a game machine which is user friendly,safe and affordable and rugged where it does not exceed the height of a meter and weighing less than a kilogram having a line of sight within 30 centimeters with an extraordinary way of ejecting the ball that can automatically locate the hoop, providing enough storage for the balls that are provided for every next turn with a budget of Rs.4000/-."
 
 
-# # Black Box representation 
+## Black Box representation 
 ![black box - copy](https://user-images.githubusercontent.com/46929705/52651696-a83d0980-2f12-11e9-83f8-50cff1fa7ce3.png)
 
 
