@@ -36,6 +36,8 @@ Functional Tree
 
 
 Glass Box Representation with Flow of Inputs
+![glass box 7](https://user-images.githubusercontent.com/46956616/52691091-c001a580-2f85-11e9-8c00-92be44810cdb.png)
+
 
    
   
