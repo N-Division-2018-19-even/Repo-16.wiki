@@ -8,11 +8,10 @@
 
 ##  List of Main  Functions of a System
 
-
-
-
-
-
+1) Digitalistaion
+2) Launching
+3) Sensing & Analysing
+4) Storage
 
 
 ## User Interaction-System Behaviour Table
