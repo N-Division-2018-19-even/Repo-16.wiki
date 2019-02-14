@@ -1,4 +1,4 @@
-Weights assigned to prioritised objectives
+# Weights assigned to prioritized objectives
 
 
 
@@ -7,23 +7,13 @@ Weights assigned to prioritised objectives
 
 
 
-Pugh Chart
+# Pugh Chart
 
 
 
 
 
-Justification of Pugh Chart
-
-
-
-
-
-
-
-
-
-Selected Designs
+# Justification of Pugh Chart
 
 
 
@@ -33,9 +23,7 @@ Selected Designs
 
 
 
-
-
-Clustering of sub functions and functions to sub system in glass box/functional tree
+# Selected Dessign
 
 
 
@@ -47,14 +35,26 @@ Clustering of sub functions and functions to sub system in glass box/functional 
 
 
 
-Identified list of subsystems
+# Clustering of sub functions and functions to sub system in glass box/functional tree
+
+
+
+
+
+
+
+
+
+
+
+# Identified list of subsystems
 
 
 
 
  
 
-Functional tree Vs Component hierarchy
+# Functional tree Vs Component hierarchy 
 
 
 
@@ -64,7 +64,7 @@ Functional tree Vs Component hierarchy
 
 
 
-System interaction details table
+# System interaction details table
 
 
 
