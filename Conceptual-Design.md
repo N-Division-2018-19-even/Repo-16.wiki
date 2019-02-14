@@ -51,9 +51,9 @@
 
 ## Glass Box Representation with Flow of Inputs
 
-![](![glassbox png](https://user-images.githubusercontent.com/46952474/52797184-5a074200-309b-11e9-8918-850965167d2c.PNG))
+![](![glassbox png](https://user-images.githubusercontent.com/46952474/52797184-5a074200-309b-11e9-8918-850965167d2c.PNG)
 
-[glassbox.jpg.docx](https://github.com/N-Division-2018-19-even/Repo-16/files/2865599/glassbox.jpg.docx)
+
 
 
 
