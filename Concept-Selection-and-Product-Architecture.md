@@ -71,22 +71,22 @@ With the help of PUGH chart methodisation, Design 1 has been selected scoring +3
 
 -|Sub System 1|Sub System 2|
 -|-|-
-Data Interaction|||
-Material Interaction|||
-Energy Interaction|||
+Data Interaction|Yes|Yes|
+Material Interaction|Yes|No|
+Spacial Interaction|Yes|No|
 
 **Sub System 2**
 
 -|Sub System 1|Sub System 3|
 -|-|-
-Data Interaction|||
-Material Interaction|||
-Energy Interaction|||
+Data Interaction|Yes|No|
+Material Interaction|Yes|Yes|
+Spacial Interaction|Yes|Yes|
 
 **Sub System 1**
 
 -|Sub System 2|Sub System 3|
 -|-|-
-Data Interaction|||
-Material Interaction|||
-Energy Interaction|||
+Data Interaction|Yes|No|
+Material Interaction|No|Yes|
+Spacial Interaction|No|Yes|
