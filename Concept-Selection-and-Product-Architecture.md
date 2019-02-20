@@ -47,7 +47,7 @@ With the help of PUGH chart methodisation, Design 1 has been selected scoring +3
 
 # Clustering of sub functions and functions to sub system in glass box/functional tree
 
-
+![glass box](https://user-images.githubusercontent.com/46952474/53087465-40e41280-352d-11e9-8581-7bb733108c7e.PNG)
 
 
 # Identified list of subsystems
