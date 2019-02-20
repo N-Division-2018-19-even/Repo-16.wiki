@@ -26,18 +26,18 @@ Extraordinary ball projection|5|++|+|Datum|++|
 
 DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 -|-|-|-
-1|||
-1|||
-1|||
-1|||
-2|||
-2|||
-2|||
-2|||
-2|||
-4|||
-4|||
-4|||
+1|Safety|+8|This design has a gauge support that does not allow the ball to pop out.
+1|User friendly|+12|As the launcher already has a fixed angle launching is the only input with lateral movement.
+1|Rugged|+8|As this design is compressed comparitively, its more rugged.
+1|Extraordinary ball projection|+10|
+2|Safety|-8|It does not have a sideway support and are many chances for the ball to pop out.
+2|User friendly|0|
+2|Rugged|0|
+2|Extraordinary ball projection|+5|
+4|Safety|0|As this design has an inclined fall from the basket, balls if shot simultaneously chances of balls being flown out
+4|User friendly|+6|Bringing up the accurate angle for the launcher to launch the ball makes it complicated.
+4|Rugged|-4|
+4|Extraordinary ball projection|+10|
 
 
 # Selected Design
