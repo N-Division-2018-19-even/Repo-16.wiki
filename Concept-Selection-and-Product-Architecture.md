@@ -26,15 +26,15 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 1|Safety|+8|This design has a gauge support that does not allow the ball to pop out.
 1|User friendly|+12|As the launcher already has a fixed angle launching is the only input with lateral movement.
 1|Rugged|+8|As this design is compressed comparitively, its more rugged.
-1|Extraordinary ball projection|+10|
+1|Extraordinary ball projection|+10|As it works with the principle of torque its more feasible.
 2|Safety|-8|It does not have a sideway support and are many chances for the ball to pop out.
 2|User friendly|0|As the functions of this design is same of the datum we equalized it.
 2|Rugged|0|As the datum and this design have the same conceptual look with corners, we equalized it.
-2|Extraordinary ball projection|+5|
+2|Extraordinary ball projection|+5|As this launcher uses electrical impulses to shoot the ball its not that effective.
 4|Safety|0|As this design has an inclined fall from the basket, balls if shot simultaneously chances of balls being flown out
 4|User friendly|+6|Bringing up the accurate angle for the launcher to launch the ball makes it complicated.
-4|Rugged|-4|As it had a sharp 
-4|Extraordinary ball projection|+10|
+4|Rugged|-4|As it has a sharp cornering and is too large its not that rugged.
+4|Extraordinary ball projection|+10|As this launcher uses the principle of air pressure and slider, this can be more easy and feasible.
 
 
 # Selected Design
@@ -70,7 +70,7 @@ With the help of PUGH chart methodisation, Design 1 has been selected scoring +3
 **Sub System 3**
 
 -|Sub System 1|Sub System 2|
--|-|-|-
+-|-|-
 Data Interaction|||
 Material Interaction|||
 Energy Interaction|||
@@ -78,7 +78,7 @@ Energy Interaction|||
 **Sub System 2**
 
 -|Sub System 1|Sub System 3|
--|-|-|-
+-|-|-
 Data Interaction|||
 Material Interaction|||
 Energy Interaction|||
@@ -86,7 +86,7 @@ Energy Interaction|||
 **Sub System 1**
 
 -|Sub System 2|Sub System 3|
--|-|-|-
+-|-|-
 Data Interaction|||
 Material Interaction|||
 Energy Interaction|||
