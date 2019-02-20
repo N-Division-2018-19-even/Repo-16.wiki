@@ -64,7 +64,6 @@
 ## Conceptual Design
 
 ### Design 1
-![img_20190215_105110 png](https://user-images.githubusercontent.com/46952474/52955025-a3b09f00-33b1-11e9-9f1d-144fd7a5ffb8.jpg)
 
 ### Design 2
 
