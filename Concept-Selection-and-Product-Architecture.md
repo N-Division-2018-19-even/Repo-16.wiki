@@ -68,7 +68,7 @@ With the help of PUGH chart methodisation, Design 1 has been selected scoring +3
 ![functional tree](https://user-images.githubusercontent.com/46952474/53081271-82ba8c00-3520-11e9-928f-1e57abdec877.PNG)
 
 # Component hierarchy
-![](https://user-images.githubusercontent.com/43471963/53083400-de871400-3524-11e9-921c-a17e2417bb3a.jpg)
+![](https://user-images.githubusercontent.com/43471963/53083749-7f75cf00-3525-11e9-9671-f276e3734639.jpg)
 
 
 
