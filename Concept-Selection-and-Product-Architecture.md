@@ -61,7 +61,7 @@ With the help of PUGH chart methodisation, Design 1 has been selected scoring +3
 
 # Functional tree Vs Component hierarchy 
 
-
+![52815691-5a1c3780-30c5-11e9-865f-2d2a31762bff](https://user-images.githubusercontent.com/46952474/53080475-c7ddbe80-351e-11e9-85d7-8b87f7f71e08.jpg)
 
 
 # System interaction details table
