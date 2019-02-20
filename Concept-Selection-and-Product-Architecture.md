@@ -8,9 +8,6 @@
 
 
 
-
-
-
 # Pugh Chart
 Objectives|Weightage|Design 1|Design 2| Design 3| Design 4|
 -|-|-|-|-|-
@@ -31,12 +28,12 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 1|Rugged|+8|As this design is compressed comparitively, its more rugged.
 1|Extraordinary ball projection|+10|
 2|Safety|-8|It does not have a sideway support and are many chances for the ball to pop out.
-2|User friendly|0|
-2|Rugged|0|
+2|User friendly|0|As the functions of this design is same of the datum we equalized it.
+2|Rugged|0|As the datum and this design have the same conceptual look with corners, we equalized it.
 2|Extraordinary ball projection|+5|
 4|Safety|0|As this design has an inclined fall from the basket, balls if shot simultaneously chances of balls being flown out
 4|User friendly|+6|Bringing up the accurate angle for the launcher to launch the ball makes it complicated.
-4|Rugged|-4|
+4|Rugged|-4|As it had a sharp 
 4|Extraordinary ball projection|+10|
 
 
@@ -53,20 +50,13 @@ With the help of PUGH chart methodisation, Design 1 has been selected scoring +3
 
 
 
-
-
-
-
-
-
-
 # Identified list of subsystems
 
 1.Launching Unit
 
 2.Sensing & Analysing Unit
 
-3.Storage Unit
+3.Body & Storage Unit
  
 
 # Functional tree Vs Component hierarchy 
@@ -74,40 +64,29 @@ With the help of PUGH chart methodisation, Design 1 has been selected scoring +3
 
 
 
-
-
-
-
-
 # System interaction details table
-**Sub System 4**
 
--|Sub System 1|Sub System 2|Sub System 3|
--|-|-|-
-Data Interaction||||
-Material Interaction||||
-Energy Interaction||||
 
 **Sub System 3**
 
--|Sub System 1|Sub System 2|Sub System 4|
+-|Sub System 1|Sub System 2|
 -|-|-|-
-Data Interaction||||
-Material Interaction||||
-Energy Interaction||||
+Data Interaction|||
+Material Interaction|||
+Energy Interaction|||
 
 **Sub System 2**
 
--|Sub System 1|Sub System 3|Sub System 4|
+-|Sub System 1|Sub System 3|
 -|-|-|-
-Data Interaction||||
-Material Interaction||||
-Energy Interaction||||
+Data Interaction|||
+Material Interaction|||
+Energy Interaction|||
 
 **Sub System 1**
 
--|Sub System 2|Sub System 3|Sub System 4|
+-|Sub System 2|Sub System 3|
 -|-|-|-
-Data Interaction||||
-Material Interaction||||
-Energy Interaction||||
+Data Interaction|||
+Material Interaction|||
+Energy Interaction|||
