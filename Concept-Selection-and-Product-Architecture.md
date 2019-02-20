@@ -24,7 +24,20 @@ Extraordinary ball projection|5|++|+|Datum|++|
 
 # Justification of Pugh Chart
 
-Comparing all four designs in the PUGH chart, we came to the conclusion of choosing Design 1. We chose this design because compared to other designs, it has the best safety feature, rugged enough than others, easy handling with the most extraordinary launcher in its segment.
+DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
+-|-|-|-
+1|||
+1|||
+1|||
+1|||
+2|||
+2|||
+2|||
+2|||
+2|||
+4|||
+4|||
+4|||
 
 
 # Selected Design
