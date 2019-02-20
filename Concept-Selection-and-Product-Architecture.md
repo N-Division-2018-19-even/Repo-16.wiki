@@ -84,6 +84,8 @@ Data Interaction|Yes|Yes|
 Material Interaction|Yes|No|
 Spacial Interaction|Yes|No|
 
+Justification:
+
 **Sub System 2**
 
 -|Sub System 1|Sub System 3|
@@ -92,6 +94,8 @@ Data Interaction|Yes|No|
 Material Interaction|Yes|Yes|
 Spacial Interaction|Yes|Yes|
 
+Justification:
+
 **Sub System 1**
 
 -|Sub System 2|Sub System 3|
@@ -99,3 +103,5 @@ Spacial Interaction|Yes|Yes|
 Data Interaction|Yes|No|
 Material Interaction|No|Yes|
 Spacial Interaction|No|Yes|
+
+Justification:
