@@ -66,13 +66,13 @@
 ### Design 1
 ![img_20190215_105110 png](https://user-images.githubusercontent.com/46952474/53076609-0458ec80-3516-11e9-8647-326dd0520f0b.jpg))
 ### Design 2
-
+![](https://user-images.githubusercontent.com/43471963/53076087-ce673880-3514-11e9-82fc-b7da2fbe650c.jpg)
 ### Design 3
 ![img_20190215_105325 png](https://user-images.githubusercontent.com/46952474/52955134-f427fc80-33b1-11e9-9564-0e16b3b6cbe6.jpg)
 
 
 ### Design 4
-
+![](https://user-images.githubusercontent.com/43471963/53076088-ce673880-3514-11e9-9369-de06980c364f.jpg)
 
 
 
