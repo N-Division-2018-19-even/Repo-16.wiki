@@ -44,6 +44,10 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 With the help of PUGH chart methodisation, Design 1 has been selected scoring +38 with respect to wightages assigned to the objectives. 
 
 
+![img_20190215_105110 png](https://user-images.githubusercontent.com/46952474/53076609-0458ec80-3516-11e9-8647-326dd0520f0b.jpg))
+
+
+
 # Clustering of sub functions and functions to sub system in glass box/functional tree
 
 
