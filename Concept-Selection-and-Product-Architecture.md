@@ -40,8 +40,7 @@ DESIGN IDEA NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION
 # Selected Design
 With the help of PUGH chart methodisation, Design 1 has been selected scoring +38 with respect to wightages assigned to the objectives. 
 
-
-![img_20190215_105110 png](https://user-images.githubusercontent.com/46952474/53076609-0458ec80-3516-11e9-8647-326dd0520f0b.jpg))
+![](https://user-images.githubusercontent.com/43471963/53216571-10aa8a00-367b-11e9-8464-9dd7b2a6f4d0.JPG)
 
 
 
