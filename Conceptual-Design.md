@@ -3,8 +3,8 @@
 
 
 ## Black Box representation 
-  ![black box snip](https://user-images.githubusercontent.com/46952474/53218145-fd9ab880-3680-11e9-957c-61359d77fc43.PNG)
-               
+  ![black box sn](https://user-images.githubusercontent.com/46929705/53218394-ed370d80-3681-11e9-9fdd-5dd6af951ae3.PNG)
+
 
 
 ##  List of Main  Functions of a System
