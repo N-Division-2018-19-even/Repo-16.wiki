@@ -82,6 +82,7 @@ Data Interaction|Yes|Yes|
 Material Interaction|Yes|No|
 Spacial Interaction|Yes|No|
 
+Justification:There is interaction between subsystems 1 and 2 as the analysing and sensing unit use data to store and transfer to the launching unit.Material interactions take place between subsystems 3 and 1 as the whole outlook is materialised with the lunching unit.Spacial interaction takes place between subsystems 1 and 3 as they require the appropriate gaps and con-joints for some spares to be worked.
 
 **Sub System 2**
 
@@ -91,6 +92,7 @@ Data Interaction|Yes|No|
 Material Interaction|Yes|Yes|
 Spacial Interaction|Yes|Yes|
 
+Justification:There is interaction between subsystems 1 and 2 as the analysing and sensing unit use data to store and transfer to the launching unit.Material interactions take place between subsystems 3 and 1 as the whole outlook is materialised with the lunching unit.Spacial interaction takes place between subsystems 1 and 3 as they require the appropriate gaps and con-joints for some spares to be worked.
 
 
 **Sub System 1**
@@ -101,4 +103,5 @@ Data Interaction|Yes|No|
 Material Interaction|No|Yes|
 Spacial Interaction|No|Yes|
 
+Justification:There is an interaction between subsystem 1 and 2 as the analysing and sensing unit use data to store and transfer to the launching unit.Material interactions take place between subsystems 3 and 1 as the whole outlook is materialised with the lunching unit.Spacial interaction takes place between subsystems 1 and 3 as they require the appropriate gaps and con-joints for some spares to be worked.
 
