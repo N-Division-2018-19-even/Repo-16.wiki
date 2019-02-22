@@ -72,7 +72,6 @@ With the help of PUGH chart methodisation, Design 1 has been selected scoring +3
 
 
 
-
 # System interaction details table
 
 
@@ -84,7 +83,6 @@ Data Interaction|Yes|Yes|
 Material Interaction|Yes|No|
 Spacial Interaction|Yes|No|
 
-Justification:
 
 **Sub System 2**
 
@@ -94,7 +92,7 @@ Data Interaction|Yes|No|
 Material Interaction|Yes|Yes|
 Spacial Interaction|Yes|Yes|
 
-Justification:
+
 
 **Sub System 1**
 
@@ -104,4 +102,4 @@ Data Interaction|Yes|No|
 Material Interaction|No|Yes|
 Spacial Interaction|No|Yes|
 
-Justification:
+
