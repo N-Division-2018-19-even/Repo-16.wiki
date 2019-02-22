@@ -62,15 +62,15 @@
 ## Conceptual Design
 
 ### Design 1
-![img_20190215_105110 png](https://user-images.githubusercontent.com/46952474/53076609-0458ec80-3516-11e9-8647-326dd0520f0b.jpg))
+![](https://user-images.githubusercontent.com/43471963/53216570-10aa8a00-367b-11e9-9d50-e6fba2ec5750.JPG)
 ### Design 2
-![](https://user-images.githubusercontent.com/43471963/53076087-ce673880-3514-11e9-82fc-b7da2fbe650c.jpg)
+![](https://user-images.githubusercontent.com/43471963/53216571-10aa8a00-367b-11e9-8464-9dd7b2a6f4d0.JPG)
 ### Design 3
-![img_20190215_105325 png](https://user-images.githubusercontent.com/46952474/52955134-f427fc80-33b1-11e9-9564-0e16b3b6cbe6.jpg)
+![](https://user-images.githubusercontent.com/43471963/53216572-11432080-367b-11e9-9151-364572a58382.jpg)
 
 
 ### Design 4
-![](https://user-images.githubusercontent.com/43471963/53076088-ce673880-3514-11e9-9369-de06980c364f.jpg)
+![](https://user-images.githubusercontent.com/43471963/53216573-11432080-367b-11e9-984a-52ef03034328.JPG)
 
 
 
