@@ -25,6 +25,33 @@
 
 
 # Bill of Material of full system
+Sr.No|Materials|Quantity|Sign|
+-|-|-|-
+1|Foam sheet|30*60cm(4mm)|-
+2|Ply wood|40*60(4mm)|-
+3|L-Clamps|8|-
+4|Screws and Nuts|28|-
+5|Single stranded wire|30cm|-
+6|Acrylic glue|1 bottle|-
+7|Aluminium L-Clamps|4|-
+8|Nylon rod|(5mm)15cm|-
+9|Aluminium hollow rod|(5mm)15cm|-
+10|Acrylic small strip|15*5(4mm)|-
+11|male to male wires|8|-
+12|male to female wires|8|-
+13|female to female wires|8|-
+14|Nails|14|-
+
+
+
+
+
+
+
+
+
+ 
+
 
 
 
