@@ -69,7 +69,7 @@ Subsystem--1
 
 
 
-
+![circuit 1](https://user-images.githubusercontent.com/46952474/57276039-f1d66400-70bd-11e9-865a-eea2b0516bcc.PNG)
 
 
 
