@@ -14,6 +14,13 @@ Here a Launcher is made by using 2  toy DC motors of 1000's of rpm which is conn
 
 # Interaction Aspect Details
 
+-|Display and sensing unit|-
+-|-|-
+Interaction|Display Unit|Sensing Unit
+Data Interaction|YES|YES
+Material Interaction|-|YES
+Energy Interaction|-|-
+Spatial Interaction|YES|YES
 
 
 
