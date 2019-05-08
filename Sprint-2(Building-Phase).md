@@ -24,7 +24,7 @@ Spatial Interaction|YES|YES
 
 # PROGRAM
 
-`#include <Servo.h>
+``#include <Servo.h>
 
 Servo myservo;  // create servo object to control a servo
 
@@ -41,7 +41,7 @@ void loop() {
   myservo.write(val);                  // sets the servo position according to the scaled value
   delay(15);                           // waits for the servo to get there
 }
-''
+``
 
 
 
