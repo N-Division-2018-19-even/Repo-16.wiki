@@ -21,7 +21,8 @@
 
 ![final circuit](https://user-images.githubusercontent.com/46952474/57277125-1da71900-70c1-11e9-866e-796657fced7c.PNG)
 
-
+## Flow chart 
+![](https://user-images.githubusercontent.com/46952474/57368482-ddbb6100-71a8-11e9-82d2-8423bcdff1d1.PNG)
 
 # Bill of Material of full system
 Sr.No|Materials|Quantity|Sign|
