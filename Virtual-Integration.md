@@ -1,4 +1,3 @@
-# Image of assembly of entire system
 
 
 
@@ -9,7 +8,7 @@
 
 
 
-# Flow Chart of entire system
+
 
 
 
