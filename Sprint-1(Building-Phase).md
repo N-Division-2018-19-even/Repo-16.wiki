@@ -40,14 +40,13 @@ Spatial Interaction|YES|YES
 
 # Program
 
-``// this is code for display , when a ball passes through the loop , score increases by 2
+`// this is code for display , when a ball passes through the loop , score increases by 2
 #include <Arduino.h>
 #include <TM1637Display.h>
-#include <Servo.h>
 
 // Module connection pins (Digital Pins)
-#define CLK 8
-#define DIO 9
+#define CLK 2
+#define DIO 3
 
 // The amount of time (in milliseconds) between tests
 #define TEST_DELAY   2000
@@ -58,20 +57,13 @@ TM1637Display display(CLK, DIO);
 
 
 
-int pirPin = 7; //digital 2
+int pirPin = 9; //digital 2
 int counter = 0;
 int state;
 int laststate = HIGH;
 int i;
 
-
- Servo myservo;  // create servo object to control a servo
-
-int potpin = 0;  // analog pin used to connect the potentiometer
-int val;    // variable to read the value from the analog pin
- 
 void setup(){
-  myservo.attach(8);  // attaches the servo on pin 9 to the servo object
 Serial.begin(9600);
 pinMode(pirPin, INPUT);
 }
@@ -79,6 +71,27 @@ pinMode(pirPin, INPUT);
 void loop(){
   display.setBrightness(0x0f);
     uint8_t data[] = { 0x0, 0x0, 0x0, 0x0 };
+
+  
+  
+
+  display.setSegments(data);
+    int state = digitalRead(pirPin);
+       if ( state != laststate) {
+                   
+       //was motion detected
+       counter=counter+1;
+       i=counter;
+    ;
+       Serial.println(counter);
+      }
+         display.showNumberDec(i);
+       
+   
+    
+  laststate = state;
+    delay(0);
+  }`
 
   
   
