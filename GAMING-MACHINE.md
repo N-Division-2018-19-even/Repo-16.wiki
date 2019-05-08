@@ -68,7 +68,7 @@ a. The height of the machine should not exceed 1 meter.
 
 b. Cost of the machine should not exceed Rs.4000/-
 
-c. The line of sight between ball and hoop should not exceed 30 centimeters.
+c. The line of sight between ball and hoop should not exceed 60 centimeters.
 
 d. The weight of machine should not exceed 1000 grams
 
