@@ -2,10 +2,11 @@
 A new shopping mall which has opened in Hubli is interested to have an innovative interactive robotic game in their gaming center. Though claw machine was mentioned by the client as an example she is not very keen on that game machine.
 
 ## Designers
-1. Vishal 
+1. Sai Preetham M
 2. Maruti 
 3. Ilyas 
-4. Sai Preetham
+4. Vishal
+
 
 
 ## Client:
