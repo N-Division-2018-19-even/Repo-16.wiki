@@ -106,10 +106,25 @@ Sr.No|Materials|Quantity
 
 
 
+Subsystem 2
 
+Sr.No|Materials|Quantity
+-|-|-
+1|foam sheet|40*60(3mm)
+2|acrylic glue|1 bottle
 
+Subsystem 3
 
-
+Sr.No|Materials|Quantity
+-|-|-
+1|foam sheet|10*5(3mm)
+2|acrylic gum|1 bottle
+3|switch|1
+4|5V adapter|1
+5|Servo 9gm|1
+6|male to male wires|3
+7|male to female wires|3
+8|female to female wires|3
 
 
 
