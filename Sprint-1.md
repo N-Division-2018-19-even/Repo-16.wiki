@@ -15,18 +15,19 @@ Sr.No|Materials|Quantity
 9|IR sensors|3
 10|LED display|4-digit
 
-Here the body is designed in such a way that 3 sides i.e 2 sides and the back side are made up of wooden planks and the base is made up of foam sheet(5mm).These all sides are connected as shown by M4 nuts n bolts.And the L clamp stand at the base.3 baskets(paper cups) are used in such a way that 2 acts like goal and one as basket. 3 IR sensors are kept in each basket, display is fitted at the front and all these are connected using jumpper wires to bread board and aurdino mega.
-
-
-
-
-
-
+Here the body is designed in such a way that 3 sides i.e 2 sides and the back side are made up of wooden planks and the base is made up of foam sheet(5mm).These all sides are connected as shown by M4 nuts n bolts.And the L clamp stand at the base.3 baskets(paper cups) are used in such a way that 2 acts like goal and one as basket. 3 IR sensors are kept in each basket, display is fitted at the front and all these are connected using jumpper wires to bread board and arduino mega.
 
 
 
 
 # Interaction aspect details
+-|Display and sensing unit|-
+-|-|-
+Interaction|Display Unit|Sensing Unit
+Data Interaction|YES|YES
+Material Interaction|-|YES
+Energy Interaction|-|-
+Spatial Interaction|YES|YES
 
 
 
