@@ -40,7 +40,7 @@ Spatial Interaction|YES|YES
 
 # Program
 
-`// this is code for display , when a ball passes through the loop , score increases by 2
+```// this is code for display , when a ball passes through the loop , score increases by 2
 #include <Arduino.h>
 #include <TM1637Display.h>
 #include <Servo.h>
@@ -103,7 +103,7 @@ void loop(){
   val = map(val, 0, 1023, 0, 180);     // scale it to use it with the servo (value between 0 and 180)
   myservo.write(val);                  // sets the servo position according to the scaled value
  
-  }`
+  }```
 
 
 
