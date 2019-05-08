@@ -7,7 +7,7 @@
 
 # Fabrication Plan
 
-
+Here a Launcher is made by using 2  toy DC motors of 1000's of rpm which is connected to a switch (key) then it is connected to 5V adapter as supply via hull connector.Both the DC motors are filed by using foam sheets(3mm) as shown.And this setup is set on an plate made up of foam of 10cm diameter, which is further connected to servo (9gm) for the rotation of the plate. And the rotation of servo is controlled by the potentiometer. All these connections are given to bread board and aurdino mega through Jummper wires.
 
 
 
