@@ -4,4 +4,29 @@
 
 
 
+
+# Fabrication Plan
+
+
+
+
+
+
+#Interaction Aspect Details
+
+
+
+
+
+
+#Program
+
+
+
+
+# Built Subsystem Photo
+
+
+
+
  
