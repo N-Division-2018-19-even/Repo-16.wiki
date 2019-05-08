@@ -25,12 +25,6 @@ Spatial Interaction|YES|YES
 
 
 
-
-# Program
-
-
-
-
 # Built Subsystem Photo
 
 
