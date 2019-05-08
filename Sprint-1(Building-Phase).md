@@ -40,7 +40,7 @@ Spatial Interaction|YES|YES
 
 # Program
 
-```// this is code for display , when a ball passes through the loop , score increases by 2
+``// this is code for display , when a ball passes through the loop , score increases by 2
 #include <Arduino.h>
 #include <TM1637Display.h>
 #include <Servo.h>
