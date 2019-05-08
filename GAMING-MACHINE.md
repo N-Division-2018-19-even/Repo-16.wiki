@@ -83,7 +83,7 @@ b. Push the ball in the hoop.
 
 c. Providing storage space for extra balls
 
-d. Automatically providing the balls for every next turn.
+d. mechanically providing the balls for every next turn.
 
 ## Revised Problem Definition:
 
